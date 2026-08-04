@@ -7,6 +7,8 @@
 
 *MAE/RMSE reported on the log1p-transformed target, not raw dollars — see Preprocessing.
 
+🔗 [View & Run this Notebook on Kaggle](https://www.kaggle.com/code/rushittholiya/03-medical-cost-personal-datasets)
+
 ---
 
 ## 📋 Problem
@@ -68,3 +70,7 @@ X_test_trf = trf.transform(X_test)
 
 ## 💭 Takeaway
 A second, independent confirmation of the phase-01 lesson: when features aren't strongly collinear, regularized regression is a tuning exercise with no real payoff. The actual signal in this notebook was catching the skewed target early and encoding categoricals correctly — not which linear model variant ultimately won.
+
+---
+
+📎 More notebooks like this on my [Kaggle Profile](https://www.kaggle.com/rushittholiya)
